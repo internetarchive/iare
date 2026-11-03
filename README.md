@@ -7,7 +7,9 @@ IARE takes the URL of a Wikipedia article, sends it to the
 reference and every linked URL in an interactive, filterable column display.
 Display columns currently include live link status, Wayback Machine archive status, source reliability, WikiSignals scores, source type (article, book, papers/DOIs, etc.), citation templates and more.
 
-**Current Staging version:** https://internetarchive.github.io/iare/
+**Code base (this repo):** https://github.com/internetarchive/iare
+
+**Current Deployed Staging version:** https://internetarchive.github.io/iare/
 
 **Issues:** https://github.com/internetarchive/iare/issues
 
