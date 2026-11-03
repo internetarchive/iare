@@ -17,7 +17,6 @@ Display columns currently include live link status, Wayback Machine archive stat
 |---|---|
 | [User Guide](docs/USER_GUIDE.md) | People using IARE to explore an article's references |
 | [Architecture](docs/ARCHITECTURE.md) | Developers working on the IARE codebase |
-| [Development notes](_notes/_archive/README.development_notes.md) | Filter/flock implementation details |
 | [Release notes](docs/release_notes/) | Per-version release notes |
 
 ## Limitations
