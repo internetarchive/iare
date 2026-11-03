@@ -85,23 +85,6 @@ which runs `npm install && npm run build` on Node 20 and publishes `dist/` to Gi
 https://internetarchive.github.io/iare/. You can also start it manually (`workflow_dispatch`), by 
 clicking `Run Workflow', and choosing another branch to deploy if desired.
 
-<div style="background-color: #145261; padding: 15px; border-radius: 5px; margin-left:85px">
-#### Docker
-
-```bash
-docker image build -t iare .
-```
-
-```bash
-docker container run --rm -it -p 3000:3000 iare
-```
-
-> The `Dockerfile` and `builder.sh` were written for the older Create React App build and
-> still serve or copy a `build/` folder. Vite now outputs to `dist/`, so update both to
-> `dist` before relying on them.
-
-</div>
-
 ### Production
 
 There is currently no production deployment.
